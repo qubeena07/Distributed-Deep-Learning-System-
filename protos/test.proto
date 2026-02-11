@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+service SquareService{
+    rpc sqaure(Number) returns (Result);
+}
+
+message Number{
+    int32 input = 1;
+
+
+}
+
+message Result{
+    int32 response = 1;
+}
